@@ -1,3 +1,5 @@
+<a href="https://kochurin.github.io/genshin-4201/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cover-dark.svg"><img src="docs/cover-light.svg" width="100%" alt="Ошибка 4201. Интернет есть, а Genshin Impact не пускает: проверка и шаги"></picture></a>
+
 # Ошибка 4201 в Genshin Impact: что делать
 
 ![Ошибка 4201](cover.jpg)
@@ -21,3 +23,5 @@
 [SkyrimVPN](https://t.me/SkyrimVPN_bot?start=g4201_gh): 3 дня бесплатно, дальше от 250 ₽ в месяц
 
 Мы не связаны с HoYoverse
+
+Другие проекты: [github.com/Kochurin](https://github.com/Kochurin)
